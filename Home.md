@@ -22,10 +22,10 @@ Essa estrutura permite que IAs interpretem emoções humanas com **precisão num
 
 | Documento | Descrição |
 |----------|-----------|
-| [📘 Guia Didático (GUIA.md)](https://github.com/zennetech/MDEIv1/blob/main/GUIA.md) | Introdução clara e visual com código Python |
-| [📎 PDF para Investidores e Cientistas](https://github.com/zennetech/MDEIv1/blob/main/docs/MDEI_investidor.pdf) | Visão estratégica + aplicações práticas |
-| [🧮 Código Simples Python](https://github.com/zennetech/MDEIv1/blob/main/code/simulador_mdei.py) | Demonstração vetorial básica |
-| [📚 Artigo Científico (em LaTeX)](https://github.com/zennetech/MDEIv1/blob/main/article/MDEI_Artigo.tex) | Versão formal para submissão |
+| [📘 Guia Didático (GUIA.md)](https://github.com/zennetech/MDEI/blob/main/GUIA.md) | Introdução clara e visual com código Python |
+| [📎Guia Para Investidores e Cientistas](https://github.com/zennetech/MDEI/blob/main/Relat%C3%B3rio%20para%20Investidores.md) | Visão estratégica + aplicações práticas |
+[📎Resumo do Artigo] https://github.com/zennetech/MDEI/blob/main/RESUMO.md
+| [📚 Artigo Científico (em LaTeX)][(https://github.com/zennetech/MDEIv1/blob/main/article/MDEI_Artigo.tex)](https://github.com/zennetech/MDEI/blob/main/artigo%20final%20versao%203.md) | Versão formal para submissão |
 
 ---
 
