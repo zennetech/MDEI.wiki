@@ -66,7 +66,7 @@ O MDEI se ancora em:
 | [📎 Relatório para Investidores](https://github.com/zennetech/MDEI/blob/main/Relat%C3%B3rio%20para%20Investidores.md) | Visão estratégica + aplicações práticas |
 | [📑 Resumo do Artigo](https://github.com/zennetech/MDEI/blob/main/RESUMO.md) | Versão compacta e acessível |
 | [📚 Artigo Científico (em LaTeX)](https://github.com/zennetech/MDEI/blob/main/artigo%20final%20versao%203.md) | Estrutura acadêmica completa |
-
+https://teoriamdei.zennetech.com/
 ---
 
 ## 🚨 DESTAQUE: Acesse o artigo interativo visual
