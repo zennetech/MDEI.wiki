@@ -94,6 +94,7 @@ https://teoriamdei.zennetech.com/
 | 📚 Artigos e LaTeX | [Pasta de Artigos](https://github.com/zennetech/MDEIv1/tree/main/article) |
 | 📂 Wiki Pública (esta) | [MDEI Wiki](https://github.com/zennetech/MDEI.wiki.git) |
 
+📚 Visite /// https://zenne.net.br/
 ---
 
 ## 🚀 Colabore com o Futuro da Cognição Artificial
