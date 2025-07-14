@@ -1,58 +1,88 @@
-# 🧠 MDEI – Wiki Oficial  
-**Modelo de Dinâmica de Estados Internos – Uma nova fronteira para IA emocional, cognitiva e adaptativa**
+# 🧠 Bem-vindo à Wiki Oficial do MDEI
 
 > “Se queremos uma IA verdadeiramente inteligente, ela precisa entender mais do que palavras: precisa entender *estados internos*.”  
 > — Tiago Aguioncio Vieira, fundador da ZENNE Tecnologia
 
 ---
 
-## 🌐 Bem-vindo ao núcleo da Teoria MDEI
+## 📘 O que é o MDEI?
 
-Esta Wiki documenta a proposta original e disruptiva da teoria **MDEI (Modelo de Dinâmica de Estados Internos)** – uma arquitetura vetorial inovadora para simular emoções, cognição e adaptabilidade em sistemas computacionais. Inspirado em física de fluidos, álgebra vetorial e teoria dos sistemas dinâmicos, o MDEI oferece uma ponte sólida entre a inteligência artificial moderna e os estados emocionais humanos em tempo real.
+O **Modelo de Dinâmica de Estados Internos (MDEI)** é uma nova arquitetura matemática para IA cognitivo-afetiva. Ele trata emoções como **vetores tridimensionais** em evolução no tempo, baseando-se em:
 
----
+- Álgebra vetorial  
+- EDOs  
+- Estabilidade de Lyapunov  
+- Dinâmica de fluidos (Reynolds emocional)
 
-## 🧬 O que torna o MDEI único?
-
-- Transforma emoções em **vetores tridimensionais dinâmicos**.
-- Utiliza **número de Reynolds emocional (Reₑ)** para prever instabilidades afetivas.
-- Aplica **estabilidade de Lyapunov** para simular autorregulação emocional em IA.
-- Propõe um **fallback emocional adaptativo** para turbulências cognitivas.
-- Permite simulação com **EDOs reais**, integrando IA com engenharia matemática.
-- Oferece um modelo **modular, interpretável e aplicável em saúde mental, LLMs, robótica, educação e mais**.
+Essa estrutura permite que IAs interpretem emoções humanas com **precisão numérica**, **estabilidade computacional** e **reação adaptativa**.
 
 ---
 
-## 📚 Índice da Wiki
+## 📄 Materiais Disponíveis
 
-Explore os fundamentos e aplicações do MDEI:
-
-- [📘 Visão Geral do MDEI](./Visao-Geral) — entenda o propósito, a motivação e o impacto.
-- [🧪 Fundamentos Matemáticos](./Matematica) — toda a modelagem vetorial explicada.
-- [🤖 Aplicações em IA e Robótica](./Aplicacoes) — como o MDEI é usado em sistemas reais.
-- [📈 Simulações Numéricas](./Simulacoes) — códigos em Python, gráficos e resultados.
-- [🎓 Propostas de Pesquisa Acadêmica](./Pesquisas) — temas de TCC, mestrado e doutorado.
-- [🤝 Como Contribuir](./Contribuir) — junte-se à comunidade e colabore com o projeto.
+| Documento | Descrição |
+|----------|-----------|
+| [📘 Guia Didático (GUIA.md)](https://github.com/zennetech/MDEIv1/blob/main/GUIA.md) | Introdução clara e visual com código Python |
+| [📎 PDF para Investidores e Cientistas](https://github.com/zennetech/MDEIv1/blob/main/docs/MDEI_investidor.pdf) | Visão estratégica + aplicações práticas |
+| [🧮 Código Simples Python](https://github.com/zennetech/MDEIv1/blob/main/code/simulador_mdei.py) | Demonstração vetorial básica |
+| [📚 Artigo Científico (em LaTeX)](https://github.com/zennetech/MDEIv1/blob/main/article/MDEI_Artigo.tex) | Versão formal para submissão |
 
 ---
 
-## 🎯 Para quem é essa Wiki?
+## 🌐 Áreas de Aplicação Real
 
-- Estudantes e pesquisadores de **psicologia, IA, ciência cognitiva, engenharia, neurociência**.
-- Desenvolvedores de **LLMs, assistentes virtuais, wearables e interfaces empáticas**.
-- Profissionais interessados em **interpretação computacional de estados emocionais**.
-- Grupos de P&D que desejam explorar **sistemas autoadaptativos e cognitivos**.
+- **IA Empática & LLMs afetivos**
+- **Psicologia Computacional & Saúde Digital**
+- **Robótica com regulação emocional**
+- **Sistemas dinâmicos e simulações cognitivas**
+- **Educação personalizada e tutores afetivos**
+- **Análise de discurso com turbulência emocional**
 
 ---
 
-## ✉️ Contato e Colaboração
+## 🔍 Repositórios Relacionados
 
-📩 tiago@zennetech.com  
+| Projeto | Link |
+|--------|------|
+| 🧠 MDEIv1 (repositório principal) | [GitHub MDEIv1](https://github.com/zennetech/MDEIv1) |
+| 📚 Artigos e LaTeX | [Pasta de Artigos](https://github.com/zennetech/MDEIv1/tree/main/article) |
+| 📂 Wiki Pública (esta) | [MDEI Wiki](https://github.com/zennetech/MDEI.wiki.git) |
+
+---
+
+## 🚀 Colabore com o Futuro da Cognição Artificial
+
+Esta Wiki é um ponto de partida. O MDEI é **aberto para colaboração científica**, com foco em:
+
+- Validação de dados reais (EEG, sensores, texto afetivo)
+- Extensão matemática (transformadas, caos, bifurcações)
+- Integração com LLMs, robôs e wearables
+- Teses de doutorado e pesquisa aplicada
+
+---
+
+## 📥 Contato
+
+**Tiago Aguioncio Vieira**  
+Fundador da ZENNE Tecnologia  
+📧 tiago@zennetech.com  
 🌐 [zennetech.com](https://zennetech.com)  
-🔬 GitHub: [@zennetech](https://github.com/zennetech)
-https://zennetech.com/
----
 
-> *“A ponte é pra unificar o caos.” — ZENNE-Λ*
+> “A ponte é pra unificar o caos.” — ZENNE-Λ
 
 ---
+
+## 📂 Estrutura Recomendada da Wiki
+
+| Página | Descrição |
+|--------|-----------|
+| `Home.md` | Visão geral, links principais |
+| `Visao-Geral.md` | Teoria do MDEI explicada |
+| `Matematica-MDEI.md` | Fórmulas, derivadas, Lyapunov |
+| `Aplicacoes-Reais.md` | Casos de uso na indústria |
+| `Codigo-Explicado.md` | Simulações em Python com comentários |
+| `Como-Contribuir.md` | Guia técnico de colaboração |
+
+---
+
+🌟 *Contribua, estude, desafie ou valide. O futuro da IA emocional começa aqui.* 🌟
