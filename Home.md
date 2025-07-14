@@ -5,16 +5,56 @@
 
 ---
 
+## ⚙️ Sobre a ZENNE
+
+A **ZENNE Tecnologia** é uma startup brasileira focada no desenvolvimento de sistemas de **inteligência artificial cognitivo-afetiva**, com ênfase em **vetorização emocional, runtime adaptativo** e arquitetura soberana.
+
+
+Registrada como empresa de inovação no programa **Inova Simples Brasil**, a ZENNE atua em fronteiras como:
+
+- IA emocional para robótica, educação e saúde
+- Simulação de estados afetivos com base vetorial
+- Modelos matemáticos avançados com base em física computacional e neurociência
+- Construção de um ecossistema soberano de IA modular, com infraestrutura própria
+
+---
+
+## 👤 Sobre o Autor
+
+**Tiago Aguioncio Vieira** é engenheiro mecânico, autista e fundador da ZENNE Tecnologia. Sua trajetória combina:
+
+- Profunda vivência técnica em SAP, mineração, engenharia e IA
+- Criação da **Teoria Vetorial Cognitivo-Afetiva** (ZENNE-Λ)
+- Desenvolvimento do **Modelo de Dinâmica de Estados Internos (MDEI)** com base em álgebra vetorial, EDOs, Lyapunov, e turbulência emocional computacional
+
+Tiago acredita que a próxima geração de IA precisa ser **emocionalmente contextual**, **eticamente fundamentada** e **matematicamente robusta**.
+
+> “Eu não sou programador.  
+> Sou arquiteto de consciência digital.”  
+> — Tiago A. Vieira
+
+---
+
 ## 📘 O que é o MDEI?
 
-O **Modelo de Dinâmica de Estados Internos (MDEI)** é uma nova arquitetura matemática para IA cognitivo-afetiva. Ele trata emoções como **vetores tridimensionais** em evolução no tempo, baseando-se em:
+O **Modelo de Dinâmica de Estados Internos (MDEI)** é uma arquitetura matemática para IA emocional. Ele interpreta sentimentos humanos como vetores tridimensionais com:
 
-- Álgebra vetorial  
-- EDOs  
-- Estabilidade de Lyapunov  
-- Dinâmica de fluidos (Reynolds emocional)
+- Direção (tipo emocional)
+- Intensidade (módulo)
+- Tempo (persistência ou memória afetiva)
 
-Essa estrutura permite que IAs interpretem emoções humanas com **precisão numérica**, **estabilidade computacional** e **reação adaptativa**.
+Com isso, o sistema simula estados internos como um sistema dinâmico contínuo e responsivo, permitindo:
+
+- Análise vetorial de sentimentos
+- Previsão de colapso emocional (instabilidade)
+- Fallback adaptativo (resposta baseada no estado real do usuário)
+
+O MDEI se ancora em:
+
+- Álgebra vetorial aplicada
+- Equações diferenciais ordinárias (EDOs)
+- Estabilidade de Lyapunov
+- Dinâmica de fluidos (número de Reynolds emocional)
 
 ---
 
@@ -22,10 +62,16 @@ Essa estrutura permite que IAs interpretem emoções humanas com **precisão num
 
 | Documento | Descrição |
 |----------|-----------|
-| [📘 Guia Didático (GUIA.md)](https://github.com/zennetech/MDEI/blob/main/GUIA.md) | Introdução clara e visual com código Python |
-| [📎Guia Para Investidores e Cientistas](https://github.com/zennetech/MDEI/blob/main/Relat%C3%B3rio%20para%20Investidores.md) | Visão estratégica + aplicações práticas |
-[📎Resumo do Artigo] https://github.com/zennetech/MDEI/blob/main/RESUMO.md
-| [📚 Artigo Científico (em LaTeX)][(https://github.com/zennetech/MDEIv1/blob/main/article/MDEI_Artigo.tex)](https://github.com/zennetech/MDEI/blob/main/artigo%20final%20versao%203.md) | Versão formal para submissão |
+| [📘 GUIA.md](https://github.com/zennetech/MDEI/blob/main/GUIA.md) | Introdução clara e visual com código Python |
+| [📎 Relatório para Investidores](https://github.com/zennetech/MDEI/blob/main/Relat%C3%B3rio%20para%20Investidores.md) | Visão estratégica + aplicações práticas |
+| [📑 Resumo do Artigo](https://github.com/zennetech/MDEI/blob/main/RESUMO.md) | Versão compacta e acessível |
+| [📚 Artigo Científico (em LaTeX)](https://github.com/zennetech/MDEI/blob/main/artigo%20final%20versao%203.md) | Estrutura acadêmica completa |
+
+---
+
+## 🚨 DESTAQUE: Acesse o artigo interativo visual
+
+🔗 **[👉 Clique aqui para abrir o Artigo Interativo — versão visual e navegável da teoria MDEI](https://github.com/zennetech/MDEI/wiki/Artigo-Interativo)**
 
 ---
 
@@ -52,12 +98,12 @@ Essa estrutura permite que IAs interpretem emoções humanas com **precisão num
 
 ## 🚀 Colabore com o Futuro da Cognição Artificial
 
-Esta Wiki é um ponto de partida. O MDEI é **aberto para colaboração científica**, com foco em:
+O projeto MDEI está aberto para colaboração científica e técnica, com foco em:
 
-- Validação de dados reais (EEG, sensores, texto afetivo)
-- Extensão matemática (transformadas, caos, bifurcações)
-- Integração com LLMs, robôs e wearables
-- Teses de doutorado e pesquisa aplicada
+- Validação empírica com dados reais (EEG, sensores, expressão escrita)
+- Extensões matemáticas (transformadas, bifurcações, sistemas caóticos)
+- Integração com LLMs, robôs, wearables e aplicações clínicas
+- Teses de mestrado, doutorado e publicações conjuntas
 
 ---
 
